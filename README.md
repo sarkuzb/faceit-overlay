@@ -1,5 +1,3 @@
----
-
 # FACEIT Streamer Widget for Counter-Strike
 
 This project is a **Faceit statistics widget** designed specifically for streamers who play Counter-Strike. It allows players to easily display their Faceit stats on stream using OBS or any other streaming software with a browser source.
@@ -16,5 +14,3 @@ This project is a **Faceit statistics widget** designed specifically for streame
 This app is built using React on the frontend and fetches data securely from the Faceit API. The Faceit API key is kept private on the server side, ensuring security and privacy.
 
 The Faceit API used is from [Faceit Developer Portal](https://developers.faceit.com/). The server-side API key is never exposed in client-side code.
-
----
